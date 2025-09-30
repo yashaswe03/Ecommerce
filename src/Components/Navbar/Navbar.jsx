@@ -1,15 +1,16 @@
+
 import Button from 'react-bootstrap/Button';
 import Container from 'react-bootstrap/Container';
 import Form from 'react-bootstrap/Form';
 import Nav from 'react-bootstrap/Nav';
 import Navbar from 'react-bootstrap/Navbar';
-import NavDropdown from 'react-bootstrap/NavDropdown';
+import { Link } from 'react-router-dom';
 
 function StoreNavbar() {
   return (
     <Navbar expand="lg" className="bg-body-tertiary">
       <Container fluid>
-        <Navbar.Brand href="#">My Store</Navbar.Brand>
+        <Navbar.Brand as={Link} to="/">My Store</Navbar.Brand>
         <Navbar.Toggle aria-controls="navbarScroll" />
         <Navbar.Collapse id="navbarScroll">
           <Nav
@@ -17,6 +18,8 @@ function StoreNavbar() {
             style={{ maxHeight: '100px' }}
             navbarScroll
           >
+            <Nav.Link as={Link} to="/">Home</Nav.Link>
+            <Nav.Link as={Link} to="/MyCart">Cart</Nav.Link>
           </Nav>
           <Form className="d-flex">
             <Form.Control

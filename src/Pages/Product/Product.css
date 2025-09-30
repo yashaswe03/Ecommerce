@@ -1,18 +1,23 @@
+
 .ProductPage
 {
     min-height: 100vh;
 }
-.halfDiv
-{
+.
+.ProductPage {
+    min-height: 100vh;
+}
+
+.halfDiv {
     width: 50%;
 }
-.productImagesDiv
-{
+
+.productImagesDiv {
     height: 100vh;
     background-color: black;
 }
-.productInfoDiv
-{
+
+.productInfoDiv {
     height: 100vh;
     /* background: red; */
 }
